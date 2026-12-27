@@ -1,1 +1,1 @@
-version B of the goal
+final agreed version from A and B
