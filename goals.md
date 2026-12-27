@@ -1,1 +1,1 @@
-learn the Git and pull request flow
+version A of the goal
